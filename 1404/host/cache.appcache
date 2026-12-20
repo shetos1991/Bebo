@@ -1,7 +1,8 @@
 CACHE MANIFEST
-# PS4 14.04 GoldHEN extraction - v1
+# PS4 14.04 GoldHEN extraction - v1-bebo-background
 CACHE:
 index.html
+../../shetos-background-v5.jpg
 js/chain_afunix.js
 js/core.js
 js/int64.js
