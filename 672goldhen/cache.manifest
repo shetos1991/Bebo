@@ -1,9 +1,8 @@
-CACHE MANIFEST
-# Shetos background update 2026-11-07-v12-reviewed
+CACHE MANIFEST 
 
-../shetos-background-v5.jpg
-../shetos-style-v8.css 
+../img.jpg
+../style.css 
 exp_loader.js
-goldhen_2.4b18.14.bin
+goldhen_2.4b19.bin
 index.html
 jb.js

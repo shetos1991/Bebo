@@ -1,8 +1,7 @@
-CACHE MANIFEST
-# Shetos background update 2026-11-07-v12-reviewed
+CACHE MANIFEST 
 
-../shetos-background-v5.jpg
-../shetos-style-v8.css
+../img.jpg
+../style.css
 app2usb.bin
 arabic-guy100.bin
 arabic-guy127.bin
@@ -21,7 +20,7 @@ fan-threshold70.bin
 fan-threshold75.bin
 ftp.bin
 goldhen_2.3_505.bin
-goldhen_2.4b18.14.bin
+goldhen_2.4b19.bin
 index.html
 kernel-dumper.bin
 Lamance-v0.9-1.38.bin

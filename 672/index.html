@@ -2,7 +2,7 @@
 <html manifest="cache.manifest">
 <head>
 <title>PS4 6.72 Host v3.0 by Shetos</title>
-<link rel="stylesheet" href="../shetos-style-v8.css">
+<link rel="stylesheet" href="../style.css">
 <script>
 function DLProgress(e){Percent=(Math.round(e.loaded / e.total * 100));window.msgs.innerHTML="Installing Offline Cache: " + Percent + "%";}
 function DisplayCacheProgress(){setTimeout(function(){window.msgs.innerHTML="Cache Installed Successfully ✔";},1000);setTimeout(function(){window.msgs.innerHTML="Now Close And Re-Open Your Browser ...";},3000);}window.applicationCache.addEventListener("progress",DLProgress,false);window.applicationCache.oncached=function(e){DisplayCacheProgress();};window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
@@ -36,7 +36,7 @@ else {
 <hr>
 <br>
 <h1 style="font-size: 18px;"><font color="green">Pass = <span id="passCounter"></span>&nbsp;&nbsp;&nbsp;&nbsp;<font color="yellow">Main Payloads</span>&nbsp;&nbsp;&nbsp;&nbsp;<font color="red">Fail = <span id="failCounter"></span></h1>
-<button class="btn" onclick="load_goldhen()"> GoldHEN v2.4b18.14 </button>
+<button class="btn" onclick="load_goldhen()"> GoldHEN v2.4b19 </button>
 <button class="btn" onclick="load_hen()"> HEN v2.1.3 </button>
 <button class="btn" onclick="load_henb()"> HEN v2.1.3b </button>
 <button class="btn" onclick="load_mira()"> Mira </button>
@@ -114,7 +114,6 @@ else {
 <br>
 <button class="btn" onclick="load_menu()" style="margin-bottom: 303px;"> Return </button>
 </div>
-<h1 style="margin-top: 43px;">Shetos</h1>
 <script>
 for(var i=40; i<=79; i++){var select = document.getElementById("tempC"); var option = document.createElement("OPTION"); select.options.add(option); option.text = i; option.value = i;}
 tempC.value=60;
@@ -158,9 +157,9 @@ function loadScript(){getScript("jb2.js",function(){setTimeout(jailbreak2,1500);
 }
 
 function load_goldhen(){
-msgs.innerHTML="Loading GoldHEN v2.4b18.14 ...";
-LoadedMSG="GoldHEN v2.4b18.14 Loaded ✔";
-PLfile="goldhen_2.4b18.14.bin";
+msgs.innerHTML="Loading GoldHEN v2.4b19 ...";
+LoadedMSG="GoldHEN v2.4b19 Loaded ✔";
+PLfile="goldhen_2.4b19.bin";
 setTimeout(jailbreak,500);
 }
 
